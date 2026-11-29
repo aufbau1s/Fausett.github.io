@@ -25,7 +25,7 @@ Status key: [next] [writing] [with frank] [done]
 9. [ ] Research — the RL fine-tuning project + interests, updated for Fall 2026 at Columbia.
 10. [ ] Reading — replace stub notes ("In progress.") with one real sentence per book.
 11. [ ] Project: DTC margin recovery — strongest page on the site; light once-over only.
-12. [ ] Note: Your business isn't a golden goose (from the About page's related reading)
+12. [ ] Note: The Golden Goose Fallacy — PUBLISHED Nov 28, 2026 (pages/notes/golden-goose-fallacy.html) (from the About page's related reading)
 13. [ ] Note: Why incentives determine outcomes (from the About page's related reading)
 14. [ ] Note: How to set ad budgets when profit, ROI, and cash flow all matter
     (vault pipeline; examples must be generic/hypothetical).
